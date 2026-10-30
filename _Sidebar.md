@@ -5,6 +5,7 @@
 - [CLI Reference](CLI-Reference)
 - [Agent Integration](Agent-Integration)
 - [Policy Integration](Policy-Integration)
+- [Built-in Rules](Built-in-Rules)
 - [Contracts and Code Generation](Contracts-and-Code-Generation)
 - [Platform Integration](Platform-Integration)
 - [Testing and Release](Testing-and-Release)

@@ -14,7 +14,7 @@ This wiki is the integration and maintenance guide for privometry-edge. It cover
 | Author policies and rule packs | [Policy Integration](Policy-Integration) |
 | See what the built-in rules block or ask about | [Built-in Rules](Built-in-Rules) |
 | Change schemas or generated types | [Contracts and Code Generation](Contracts-and-Code-Generation) |
-| Connect the edge to the Java platform | [Platform Integration](Platform-Integration) |
+| Connect a machine to an organization | [Connecting to Privometry](Connecting-to-Privometry) |
 | Build, test, and publish releases | [Testing and Release](Testing-and-Release) |
 | Diagnose a broken installation | [Operations and Troubleshooting](Operations-and-Troubleshooting) |
 | Review privacy and security guarantees | [Security and Privacy](Security-and-Privacy) |

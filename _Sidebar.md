@@ -7,7 +7,7 @@
 - [Policy Integration](Policy-Integration)
 - [Built-in Rules](Built-in-Rules)
 - [Contracts and Code Generation](Contracts-and-Code-Generation)
-- [Platform Integration](Platform-Integration)
+- [Connecting to Privometry](Connecting-to-Privometry)
 - [Testing and Release](Testing-and-Release)
 - [Operations and Troubleshooting](Operations-and-Troubleshooting)
 - [Security and Privacy](Security-and-Privacy)
